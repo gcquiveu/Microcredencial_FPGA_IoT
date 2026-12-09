@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#444"/>
+    </marker>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#378ADD"/>
+    </marker>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#3B6D11"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="640" fill="white"/>
+
+  <!-- Portátil docente -->
+  <rect x="20" y="60" width="190" height="130" rx="10" fill="#fff8e1" stroke="#BA7517" stroke-width="1.5"/>
+  <text x="115" y="88" text-anchor="middle" font-size="15" font-weight="bold" fill="#633806">Tu portátil</text>
+  <text x="115" y="110" text-anchor="middle" font-size="11.5" fill="#633806">editas el Dockerfile,</text>
+  <text x="115" y="127" text-anchor="middle" font-size="11.5" fill="#633806">sumador.v o los tests</text>
+  <text x="115" y="160" text-anchor="middle" font-size="12.5" font-family="Courier New, Liberation Mono, DejaVu Sans Mono, monospace" font-weight="bold" fill="#222">git push</text>
+  <text x="115" y="177" text-anchor="middle" font-size="10.5" fill="#633806">(o el lápiz ✏️ en la web)</text>
+  <line x1="210" y1="125" x2="258" y2="125" stroke="#444" stroke-width="1.6" marker-end="url(#a)"/>
+
+  <!-- Repositorio -->
+  <rect x="260" y="40" width="250" height="240" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+  <text x="385" y="64" text-anchor="middle" font-size="15" font-weight="bold" fill="#333">Repositorio en GitHub</text>
+  <g font-size="12" font-family="Courier New, Liberation Mono, DejaVu Sans Mono, monospace" fill="#333">
+    <text x="278" y="92">Dockerfile</text>
+    <text x="278" y="112">sumador.v</text>
+    <text x="278" y="132">tb_sumador.v</text>
+    <text x="278" y="152">sumador.core</text>
+    <text x="278" y="172">tests/test_sumador.py</text>
+    <text x="278" y="212" fill="#3C3489">.github/workflows/</text>
+    <text x="298" y="232" fill="#3C3489">imagen.yml</text>
+    <text x="298" y="252" fill="#3C3489">tests.yml</text>
+  </g>
+  <text x="480" y="92" text-anchor="end" font-size="10.5" fill="#777">la receta</text>
+  <text x="480" y="132" text-anchor="end" font-size="10.5" fill="#777">el diseño</text>
+  <text x="495" y="190" text-anchor="end" font-size="10.5" fill="#777">↑ la verificación</text>
+  <text x="480" y="242" text-anchor="end" font-size="10.5" fill="#777">la orquesta</text>
+
+  <!-- GitHub Actions marco -->
+  <rect x="560" y="20" width="620" height="420" rx="10" fill="#fbfbfd" stroke="#d0d7de" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="575" y="42" font-size="14" font-weight="bold" fill="#333">GitHub Actions</text>
+  <text x="700" y="42" font-size="11" fill="#666">máquinas de GitHub en la nube · sin placa</text>
+
+  <!-- Workflow imagen -->
+  <line x1="510" y1="100" x2="588" y2="100" stroke="#444" stroke-width="1.6" marker-end="url(#a)"/>
+  <text x="549" y="90" text-anchor="middle" font-size="10.5" fill="#555">si cambia el</text>
+  <text x="549" y="117" text-anchor="middle" font-size="10.5" fill="#555">Dockerfile</text>
+  <rect x="590" y="58" width="300" height="150" rx="10" fill="#f6f0fe" stroke="#7F77DD" stroke-width="1.5"/>
+  <text x="740" y="82" text-anchor="middle" font-size="15" font-weight="bold" fill="#3C3489">imagen.yml</text>
+  <text x="740" y="99" text-anchor="middle" font-size="11" fill="#3C3489">construir y publicar la imagen</text>
+  <g font-size="12" fill="#333">
+    <text x="606" y="126">1  Descargar el repositorio</text>
+    <text x="606" y="148">2  Iniciar sesión en ghcr.io</text>
+    <text x="606" y="170"><tspan font-family="Courier New, Liberation Mono, DejaVu Sans Mono, monospace">3  docker build</tspan></text>
+    <text x="606" y="192"><tspan font-family="Courier New, Liberation Mono, DejaVu Sans Mono, monospace">4  docker push</tspan></text>
+  </g>
+
+  <!-- Workflow tests -->
+  <line x1="510" y1="225" x2="588" y2="265" stroke="#444" stroke-width="1.6" marker-end="url(#a)"/>
+  <text x="552" y="268" text-anchor="middle" font-size="10.5" fill="#555">cada push</text>
+  <rect x="590" y="230" width="300" height="190" rx="10" fill="#eaf3de" stroke="#639922" stroke-width="1.5"/>
+  <text x="740" y="254" text-anchor="middle" font-size="15" font-weight="bold" fill="#27500A">tests.yml</text>
+  <text x="740" y="271" text-anchor="middle" font-size="11" fill="#27500A">todo corre DENTRO de vuestra imagen</text>
+  <g font-size="12" fill="#333">
+    <text x="606" y="298">1  Descargar el repositorio</text>
+    <text x="606" y="322">2  Simulación con FuseSoC</text>
+    <text x="626" y="338" font-size="10.5" fill="#666">imprime 20 + 22 = 42 · solo muestra</text>
+    <text x="606" y="362">3  Tests de cocotb (pytest)</text>
+    <text x="626" y="378" font-size="10.5" fill="#666">assert · comprueba y decide</text>
+  </g>
+  <rect x="620" y="390" width="110" height="22" rx="11" fill="#3B6D11"/>
+  <text x="675" y="405" text-anchor="middle" font-size="11.5" font-weight="bold" fill="white">✓ todo bien</text>
+  <rect x="745" y="390" width="130" height="22" rx="11" fill="#A32D2D"/>
+  <text x="810" y="405" text-anchor="middle" font-size="11.5" font-weight="bold" fill="white">✗ AssertionError</text>
+
+  <!-- GHCR -->
+  <rect x="940" y="120" width="220" height="140" rx="10" fill="#e8f4fd" stroke="#378ADD" stroke-width="1.5"/>
+  <text x="1050" y="146" text-anchor="middle" font-size="15" font-weight="bold" fill="#0C447C">GHCR</text>
+  <text x="1050" y="163" text-anchor="middle" font-size="11" fill="#0C447C">el «Docker Hub» de GitHub</text>
+  <text x="1050" y="192" text-anchor="middle" font-size="10.5" font-family="Courier New, Liberation Mono, DejaVu Sans Mono, monospace" fill="#222">ghcr.io/aoprescu/</text>
+  <text x="1050" y="208" text-anchor="middle" font-size="10.5" font-family="Courier New, Liberation Mono, DejaVu Sans Mono, monospace" fill="#222">fpga-tools-image:latest</text>
+  <text x="1050" y="236" text-anchor="middle" font-size="11" fill="#0C447C">pública: cualquiera la descarga</text>
+  <line x1="890" y1="170" x2="938" y2="170" stroke="#378ADD" stroke-width="1.8" marker-end="url(#b)"/>
+  <text x="914" y="160" text-anchor="middle" font-size="10.5" fill="#0C447C">sube</text>
+  <path d="M1000,260 C1000,330 940,330 892,330" fill="none" stroke="#378ADD" stroke-width="1.8" marker-end="url(#b)"/>
+  <text x="975" y="318" text-anchor="middle" font-size="10.5" fill="#0C447C">container: image</text>
+
+  <!-- Alumnos -->
+  <rect x="20" y="470" width="540" height="150" rx="10" fill="#fff8e1" stroke="#BA7517" stroke-width="1.5"/>
+  <text x="35" y="494" font-size="15" font-weight="bold" fill="#633806">Portátil de cada alumno</text>
+  <g font-size="12" fill="#333">
+    <text x="35" y="520">• <tspan font-weight="bold">Fork</tspan> de tu repositorio → su copia, con sus propios workflows</text>
+    <text x="35" y="542">• Activan Actions y hacen push: sus tests usan TU imagen</text>
+    <text x="35" y="564">• En local, con Docker Compose:</text>
+  </g>
+  <g font-size="11" font-family="Courier New, Liberation Mono, DejaVu Sans Mono, monospace" fill="#222">
+    <text x="55" y="586">image: ghcr.io/aoprescu/fpga-tools-image:latest</text>
+    <text x="55" y="604">volumes: - ./shared:/core/shared</text>
+  </g>
+  <path d="M1100,260 L1100,545 L562,545" fill="none" stroke="#378ADD" stroke-width="1.8" marker-end="url(#b)"/>
+  <text x="830" y="537" text-anchor="middle" font-size="11" fill="#0C447C">docker pull · sin compilar nada</text>
+  <line x1="290" y1="470" x2="360" y2="282" stroke="#444" stroke-width="1.4" stroke-dasharray="5 4" marker-end="url(#a)"/>
+  <text x="352" y="380" font-size="10.5" fill="#555">fork</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo0ZjQ1NDg5OC01NmFkLTQ1ZjUtYTU4Zi0yNmQ5NGZmMDJmMjkAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaG69j6sBkEZ7YDrxuUDtriQAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo3NTI0Yzc3Yi02M2ZlLTQ4ZjgtYWE3ZS04MmIxNGE4MjMyZTRscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoQTtT9iWoGmwdud+n1/8hmQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggjdBem3BeH5Y+9zrCS5kCiUdszkXJLnUmDgjsL8Zd9OOkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaN76ZoH0JI7tzqSIw4RdaoIAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYINZDgoxR/AdG/w2blfOKaFwDiTllSN0nRuYaJ6V3cr74ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GR+gZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjRmNDU0ODk4LTU2YWQtNDVmNS1hNThmLTI2ZDk0ZmYwMmYyOS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjhkY2JmNjJjLWU2ZjItNGZiNi1iNTg0LWNmZTlkNTFhOWExM3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCN0F6bcF4flj73OsJLmQKJR2zORckudSYOCOwvxl3046JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggvJUWIUY6NXHf3Q1h958FrAI5Y7o9xK9/QA0XsLojeTeiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggK+vb+zhFRMhUNtoFEB4UD6tmIeaxeBUqJJWhpexrBMB0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQOjQhWazhLDowc55lOQCXcFEdg8/bLhqjP4+F6CiJyhtR6tKox43BuZKltVMThXiydYJdIx5aQC/GvEhhIIzb2o=</c2pa:manifest></metadata></svg>
