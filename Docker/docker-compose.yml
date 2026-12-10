@@ -2,7 +2,7 @@ services:
   fpga-docker:
     build: .
     image: NOMBRE_IMAGEN
-    container_name: fpga-tools-container
+    container_name: NOMBRE_CONTENEDOR
     volumes:
       - ./shared:/core/shared
     command: tail -f /dev/null
