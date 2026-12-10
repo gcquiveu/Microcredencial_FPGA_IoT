@@ -7,7 +7,7 @@ Para ejecutar docker-compose, se hace de la siguiente manera:
 1. Arranca y ejecuta los tests:
 
 > docker compose up -d                      
-> docker compose exec NOMBRE_CONTENEDOR bash
+> docker compose exec NOMBRE_DEL_SERVICIO bash
 
 Dentro del contenedor:
 
