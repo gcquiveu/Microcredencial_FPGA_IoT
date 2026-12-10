@@ -1,0 +1,19 @@
+Utilizar docker-compose.yml para ejecutar los testbench del código.
+En esta solución asume que el código del repositorio está en la carpeta shared de la máquina local, por tanto, lo enlaza utilizando volumen
+Es necesario cambiar el nombre de la imagen y el nombre del contenedor a lo que corresponda.
+Para ejecutar docker-compose, se hace de la siguiente manera:
+
+
+1. Arranca y ejecuta los tests:
+
+> docker compose up -d                      
+> docker compose exec NOMBRE_CONTENEDOR bash
+
+Dentro del contenedor:
+
+> cd /core && fusesoc run --target=sim microcredencial:ejemplos:sumador -- --a=20 --b=22
+> cd /core/shared/sumador && pytest -v tests/
+
+2. Para apagarlo:
+
+docker compose down
