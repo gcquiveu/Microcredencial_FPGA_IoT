@@ -1,0 +1,5 @@
+Conseguir que los testbench de https://github.com/aoprescu/sumador-microcredencial-docker.git se ejecuten en el contenedor creado con la imagen de la Dockerfile.
+Pistas: 
+- utilizaremos docker run, del estilo
+  "- docker run --rm nombre_imagen fusesoc run --target=sim microcredencial:ejemplos:sumador -- --a=20 --b=22" 
+- ¿cómo enlazamos al contenedor el repositorio con el código que tenemos que ejecutar?. Explora las distintas alternativas
